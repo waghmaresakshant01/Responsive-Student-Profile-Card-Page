@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JDCOEM | Student Profiles</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Professional Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <h2 class="logo"><i class="fa-solid fa-graduation-cap"></i> JDCOEM</h2>
+            <div class="menu-toggle" id="mobile-menu">☰</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profiles">Profiles</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Animated Hero Section with Floating Particles -->
+    <header class="hero" id="home">
+        <!-- Floating Particles -->
+        <div class="particles">
+            <span class="particle p1"></span>
+            <span class="particle p2"></span>
+            <span class="particle p3"></span>
+            <span class="particle p4"></span>
+            <span class="particle p5"></span>
+        </div>
+        
+        <div class="hero-content fade-in">
+            <h1 class="hero-title"><span class="typed-text"></span><span class="cursor">&nbsp;</span></h1>
+            <p class="subtitle floating-text">Data Science & Mechanical Engineering Student Showcase</p>
+            <a href="#profiles" class="btn btn-orange pulse-btn">Explore Students</a>
+        </div>
+    </header>
+
+    <!-- Simple Profile Grid Section -->
+    <section class="profiles-section" id="profiles">
+        <div class="container fade-on-scroll">
+            <h2 class="section-title text-reveal">Featured Students</h2>
+            <div class="title-line"></div>
+            <p class="section-subtitle fade-in" style="animation-delay: 0.3s;">
+                A collective of driven individuals actively polishing their modern tech skills and building their own startup agency, <strong>The Unified Media</strong>.
+            </p>
+            
+            <div class="profiles-grid" id="profiles-grid">
+                <!-- Student cards will be injected here by script.js to keep HTML short -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 JD College of Engineering and Management. All rights reserved.</p>
+                <p class="designer-text">
+                    Website Designed by <strong>Sakshant Waghmare</strong><br>
+                    <i class="fa-solid fa-phone"></i> 8468827254 &nbsp;|&nbsp; 
+                    <i class="fa-solid fa-envelope"></i> waghmaresakshant@gmail.com
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Student Portfolio Modal -->
+    <div id="student-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
